@@ -21,11 +21,11 @@ A practical Python style guide for AI agents, based on conventions from CPython'
 ## Install
 
 ```bash
-npx skills add hoangtrann/python-development-skills@python-style-guide
+npx skills add hoangtrann/python-development-skills --skill python-style-guide
 ```
 
 Or install globally:
 
 ```bash
-npx skills add hoangtrann/python-development-skills@python-style-guide -g
+npx skills add hoangtrann/python-development-skills --skill python-style-guide -g
 ```
