@@ -7,7 +7,9 @@ description: >
   Use this skill whenever writing, reviewing, or refactoring Python code —
   including new modules, classes, functions, scripts, or library code. Also use
   when the user asks about Python conventions, best practices, code style, or
-  how to structure a Python project.
+  how to structure a Python project. For architectural decisions and design
+  patterns (Singleton, Factory, Decorator pattern, Composite, etc.), see the
+  python-design-patterns skill instead.
 ---
 
 # Python Style Guide
